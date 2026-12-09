@@ -2,7 +2,7 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <span class="brand-tag">BEST BUY</span>
       </a>
     </div>
     <button class="hamburger" @click="toggleNav">
@@ -40,7 +40,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #3c673cd7;
+  background-color: #0046be;
   color: #fff;
   padding-top: 0.5rem;
   padding-left: 1rem;
@@ -125,5 +125,24 @@ nav img {
   .hamburger {
     display: block;
   }
+}
+.brand-tag {
+  display: inline-block;
+  background-color: #ffe000;
+  color: #1d252c;
+  font-weight: 900;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  padding: 0.35rem 0.7rem;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.logo a {
+  text-decoration: none;
+}
+
+nav a {
+  color: #fff;
 }
 </style>
