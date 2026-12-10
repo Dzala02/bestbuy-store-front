@@ -2,7 +2,7 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <span class="brand-tag">BEST BUY</span>
+        <span class="brand-tag">BEST BUY</span> Holiday Deals
       </a>
     </div>
     <button class="hamburger" @click="toggleNav">
